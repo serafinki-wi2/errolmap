@@ -1,0 +1,26 @@
+body{
+    padding-bottom:40px;
+    margin:0;
+    font-family:monospace;
+    background:#1b3a5c;
+    text-align:center;
+}            
+
+.page-title{
+    color:#e8d5a3;
+    padding-top:20px;
+}
+
+.map-container{
+    position:relative;
+    width:800px;
+    margin:0 auto;
+}
+
+.map-img{
+    width:100%;
+    display:block;
+    border:4px solid #6b4a2b;
+    border-radius:8px;
+}
+    
