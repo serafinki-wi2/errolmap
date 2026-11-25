@@ -109,3 +109,14 @@ body{
     margin-top:0;
     text-align:center;
 }
+
+.modal-body{
+    display:flex;
+    gap:16px;
+    align-items:flex-start;
+}
+
+.modal-emblem{
+    width:140px;
+    border:2px solid #6d4a2b;
+}
